@@ -24,6 +24,6 @@ Use from an app:
 ```yaml
 realm:
   git:
-    url: git@github.com:Opensort-io/realm-flutter-spm.git
-    ref: v20.2.0-spm.1
+    url: https://github.com/Opensort-io/realm-flutter-spm.git
+    ref: v20.2.0-spm.2
 ```
